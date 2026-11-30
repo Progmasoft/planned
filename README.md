@@ -1,5 +1,5 @@
 <!-- SPDX-FileCopyrightText: 2026 Progmasoft <support@progmasoft.com> -->
-<!-- SPDX-License-Identifier: MIT -->
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
 # Planned Progmasoft Projects
 
@@ -43,4 +43,4 @@ Components planned alongside [OpenTala](https://github.com/Progmasoft/opentala),
 
 ## License
 
-MIT ([LICENSE.txt](LICENSE.txt)), with the Progmasoft Patent Grant ([PATENTS.md](PATENTS.md)).
+Creative Commons Attribution 4.0 International ([LICENSE.txt](LICENSE.txt), CC BY 4.0).
