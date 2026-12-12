@@ -26,4 +26,5 @@ Bindings for [Ariane](https://github.com/Progmasoft/ariane) (diagnostic renderin
 
 ## License
 
-Creative Commons Attribution 4.0 International ([LICENSE.txt](LICENSE.txt), CC BY 4.0).
+Creative Commons Attribution 4.0 International ([LICENSE.txt](LICENSE.txt), CC BY 4.0). Progmasoft's own material is
+also covered by the [Progmasoft Patent Grant 1.1](PATENTS.md).
